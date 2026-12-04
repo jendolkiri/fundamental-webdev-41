@@ -1,0 +1,16 @@
+<script>
+    const num1 = Number(prompt('Type first number'));
+    const num2 = Number(prompt('Type second number'));
+    const operator = prompt('Type operator (=, -, /, *)');
+    let output = 0;
+    if(operator === '+'){ //penjumlahan
+        output = num1 + num2;
+    }else if(operator === '-'){ // pengurangan
+        output = num1 - num2;
+    }else if(operator === '/'){ //pembagian
+        output = num1 / num2;
+    }else{ //perkalian
+        output = num1 * num2;
+    };
+    alert(`${num1} ${operator} ${num2} = ${output}`)
+</script>
