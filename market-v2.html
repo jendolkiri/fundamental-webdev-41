@@ -1,0 +1,43 @@
+<script>
+  class Products {
+      constructor(name, price, stock) {
+          this.name = name;
+          this.price = price;
+          this.stock = stock
+      }
+  }
+
+  const products = [
+      new Products('Indomie Goreng', 3100, 1000),
+      new Products('Pepsodent', 19000, 100),
+      new Products('Fruit Tea', 6000, 300),
+  ];
+
+  let printProducts = '';
+  products.forEach((value, index) =>{
+      printProducts += `${index + 1}. ${value?.name}: Rp.${value?.price} (${value?.stock}) \n`;
+  });
+
+  // WHILE DO
+  do{
+      var selectedProduct = prompt(
+        `${printProducts} \n Select product number to buy:`,
+    );
+
+      if(selectedProduct < 1 || selectedProduct > products. length) {
+          alert('Product not found');
+      }
+  } while (selectedProduct < 1 || selectedProduct > products.length)
+
+  let choosenProduct = products[selectedProduct-1] // (product yang dipilih)
+
+  do {
+    var quantity = prompt('Input quantity:');
+
+    if(quantity > choosenProduct.stock) alert('Insufficient product stock')
+  }while(quantity > choosenProduct.stock);
+
+let totalPrice = quantity * choosenProduct.price;
+
+alert(`${choosenProduct?.name}: ${quantity} x ${choosenProduct.price} = Rp.${totalPrice.toLocaleString('id-ID')}`);
+</script>

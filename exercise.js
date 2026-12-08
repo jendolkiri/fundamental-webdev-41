@@ -192,6 +192,10 @@ console.log(SumItemOfNumber(['3', 1, 'string', false, undefined, null]));
 
 
 
+
+
+
+
 //Tuliskan sebuah fungsi untuk menemukan nilai duplikat 
 //dalam sebuah array 
 // a. Contoh: arr = [1, 2, 2, 2, 3, 3, 4, 5, 5] → [2, 3, 5]

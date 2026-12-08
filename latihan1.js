@@ -24,7 +24,7 @@ function checkPrimeOrNot(number) {
       break;
     }
   }
-  if (isPrime === false) {
+  if (isPrime === false && !isPrime === false) {
     console.log(`${number} is not prime`);
   } else {
     console.log(`${number} is prime`);
@@ -54,19 +54,27 @@ if (bilangan % 2 === 0) {
 console.log(result);
 
 // Tuliskan kode untuk mencari jumlah angka 1 sampai N
-// ○ Contoh: 5 → 1 + 2 + 3 + 4 + 5 = 15 ○ Contoh: 3 → 1 + 2 + 3 = 6
+// ○ Contoh: 5 → 1 + 2 + 3 + 4 + 5 = 15
+// ○ Contoh: 3 → 1 + 2 + 3 = 6
 
 //cara pertama
 function checkSummaryFive(number) {
   let sum = 0;
+  let temp = [];
+
   for (let i = 1; i <= number; i++) {
     sum += i;
+    temp.push(i);
   }
+  console.log("===============");
+  console.log(temp.join(" + ") + " = " + sum);
+  console.log("===============");
+
   console.log(sum);
   return number;
 }
 
-checkSummaryFive(15);
+console.log(checkSummaryFive(3));
 
 // cara kedua
 function sumToN(number) {
@@ -74,10 +82,11 @@ function sumToN(number) {
   for (let i = 1; i <= number; i++) {
     total += i;
   }
+
   return total;
 }
-console.log(sumToN(10));
-console.log(sumToN(15));
+console.log(sumToN(5));
+console.log(sumToN(3));
 
 // Tuliskan kode untuk mencari faktorial suatu bilangan
 // ○ Contoh: 4! → 4 x 3 x 2 x 1 = 24

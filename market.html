@@ -1,0 +1,35 @@
+<script>
+class Product {
+    constructor(name, price, stock) {
+        this.name = name;
+        this.price = price;
+        this.stock = stock;
+    }
+}
+
+    const products = [
+        {
+            name: 'Apel',
+            price: 15000,
+            stock: 15
+    },
+        {
+            name: 'Anggur',
+            price: 55000,
+            stock: 10
+    },
+        {
+            name: 'Jeruk',
+            price: 25000,
+            stock: 25
+        }
+    ]
+
+    let printProducts = '';
+    products.forEach((value, index) => {
+        printProducts += `${index + 1}. ${value?.name}: Rp.${value?.price} (${value?.stock}) \n`;
+    });
+
+
+    prompt(`${products[init]} \n Masukan nomor produk:`);
+</script>
