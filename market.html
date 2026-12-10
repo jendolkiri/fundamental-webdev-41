@@ -31,5 +31,25 @@ class Product {
     });
 
 
-    prompt(`${products[init]} \n Masukan nomor produk:`);
+    do{
+        var selectedProduct = prompt(
+            `${printProducts} \n Select product number to buy:`,
+        );
+        
+            if (selectedProduct < 1 || selectedProduct > products.length) {
+                alert('Product not found');
+            }         
+    }while (selectedProduct < 1 || selectedProduct > products.length)
+
+    let choosenProduct = products[selectedProduct-1] //untuk product yang dipilih
+
+    do{
+        var quantity = prompt(' Input quantity:');
+
+            if (quantity > choosenProduct.stock) alert ('Insufficient produk stock')
+    } while (quantity > choosenProduct.stock);
+
+let totalPrice = quantity * choosenProduct.price;
+
+alert(`${choosenProduct?.name}: ${quantity} x ${choosenProduct?.price} = Rp.${totalPrice.toLocaleString('id-ID')}`)
 </script>

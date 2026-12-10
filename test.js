@@ -23,8 +23,21 @@
 // console.log(newNumbers);
 
 
-let init = 0;
-do{
-    console.log(init);
-    init++;
-}while(init <= 5)
+
+// function judulKeNomor(judulKolom) {
+//   let hasil = 0;
+//   const teks = judulKolom.toUpperCase();
+  
+//   for (let i = 0; i < teks.length; i++) {
+//     // 'A'.charCodeAt(0) bernilai 65
+//     const nilai = teks.charCodeAt(i) - 64;
+//     hasil = hasil * 26 + nilai;
+//   }
+  
+//   return hasil;
+// }
+
+// // Contoh penggunaan:
+// console.log(judulKeNomor("AB")); // Output: 28
+
+
