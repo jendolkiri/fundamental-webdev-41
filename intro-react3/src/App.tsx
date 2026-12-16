@@ -3,9 +3,9 @@ import { Link } from "react-router"
 function HomePage(){
   return(
     <>
-    <h1>Home Page</h1>
-    <Link to='/register'>Register</Link>
-    <Link to='/profile'>Profile</Link>
+    <h1>Beranda</h1>
+    <Link to='/register'>Daftar</Link>
+    <Link to='/login'>Masuk</Link>
     </>
   )
 }
